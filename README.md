@@ -11,3 +11,4 @@
 7. Jalankan: `npm install` lalu `npm run dev` → buka http://localhost:3000
 8. Deploy: unggah ke GitHub → import di https://vercel.com → isi dua Environment Variables yang sama → Deploy.
 "# Aplikasi_Web_TPQ_AS-Syafiiyah" 
+"# Aplikasi_Web_TPQ_As_Syafiiyah" 
